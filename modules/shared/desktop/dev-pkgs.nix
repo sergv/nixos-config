@@ -1,7 +1,7 @@
 { lib, pkgs, sergv }:
 {
   gcc = pkgs.gcc;
-  # Conflicts with gcc regarding ld.gold
+  # Conflicts with gcc regarding ‘ld.gold’, ‘c++’ and virtually all other executables.
   # clang = pkgs.clang_22;
   llvm = pkgs.llvmPackages_22.llvm;
   # bintools = pkgs.llvmPackages_22.bintools;
