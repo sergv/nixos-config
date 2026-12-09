@@ -27,7 +27,7 @@
                 "github.com" = {
                   hostname     = "github.com";
                   user         = "git";
-                  identityFile = config.sergv.user.homeDirectory + "/.ssh/github_sergv_id_rsa";
+                  identityFile = config.sergv.user.homeDirectory + "/.ssh/codeberg-sergv.key";
                 };
                 "codeberg.org" = {
                   hostname     = "codeberg.org";
