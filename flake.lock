@@ -81,6 +81,23 @@
         "type": "github"
       }
     },
+    "cabal": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1789334057,
+        "narHash": "sha256-fz5RcamZtt9SAb5jv5jGkG9kvhPtYrVL4N7kKFVubLc=",
+        "owner": "sergv",
+        "repo": "cabal",
+        "rev": "f506bb16076294125e433bd43c63f6ba8232eae7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "sergv",
+        "ref": "dev",
+        "repo": "cabal",
+        "type": "github"
+      }
+    },
     "cabal-34": {
       "flake": false,
       "locked": {
@@ -131,6 +148,23 @@
         "type": "github"
       }
     },
+    "doctest": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797039697,
+        "narHash": "sha256-KI6Xv7QWGAqI5zPl0AMsCBgZfdmmyzUMlM6T2wlQBGA=",
+        "owner": "sergv",
+        "repo": "doctest",
+        "rev": "35859124c4ee797a892e142afa5035f950b8d2f0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "sergv",
+        "ref": "master",
+        "repo": "doctest",
+        "type": "github"
+      }
+    },
     "dotemacs": {
       "inputs": {
         "emacs-src": "emacs-src",
@@ -172,6 +206,54 @@
         "owner": "sergv",
         "ref": "dev-31",
         "repo": "emacs",
+        "type": "github"
+      }
+    },
+    "eventlog2html": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1781127007,
+        "narHash": "sha256-WVmvPmMl+UN5X9bJqcJNkReM/D5WSCo5mlGWALYipXo=",
+        "owner": "sergv",
+        "repo": "eventlog2html",
+        "rev": "1d4fc8cf0793e126eca1d7ccb73f0969b4781263",
+        "type": "github"
+      },
+      "original": {
+        "owner": "sergv",
+        "repo": "eventlog2html",
+        "type": "github"
+      }
+    },
+    "fast-tags": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1772411727,
+        "narHash": "sha256-1Dj73IEG+Wx8gU9NqrYShLc+3c8wXbAORur8OOSEjow=",
+        "owner": "sergv",
+        "repo": "fast-tags",
+        "rev": "6a0559ee2c25db5107ecd754d776482e81631714",
+        "type": "github"
+      },
+      "original": {
+        "owner": "sergv",
+        "repo": "fast-tags",
+        "type": "github"
+      }
+    },
+    "faster-richer-tags": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796260869,
+        "narHash": "sha256-MK97bpdbT1EIOUPzqGm+txtmbTN6cAxCbPXjtPVdlPQ=",
+        "owner": "sergv",
+        "repo": "faster-richer-tags",
+        "rev": "521f44bb2cb0a03a55e78780fb7a5cfec4738edb",
+        "type": "github"
+      },
+      "original": {
+        "owner": "sergv",
+        "repo": "faster-richer-tags",
         "type": "github"
       }
     },
@@ -340,6 +422,11 @@
     },
     "haskell-nixpkgs-improvements": {
       "inputs": {
+        "cabal": "cabal",
+        "doctest": "doctest",
+        "eventlog2html": "eventlog2html",
+        "fast-tags": "fast-tags",
+        "faster-richer-tags": "faster-richer-tags",
         "haskellNix": [
           "haskellNix"
         ],
@@ -357,11 +444,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796507751,
-        "narHash": "sha256-mLXRc8j4XXp8zMt9Jt8uUJ/qFRlF3sCiprdprSpdMNw=",
+        "lastModified": 1797039310,
+        "narHash": "sha256-wmswdvI0/F+yeVleZijYJtN0PBVSVGNMHse7QGTAdpo=",
         "owner": "sergv",
         "repo": "haskell-nixpkgs-improvements",
-        "rev": "d3cd58783f3f2d38840821aeb95bd633207fb66a",
+        "rev": "18e150c1948ba65afb182a5349ed0deacbe30686",
         "type": "github"
       },
       "original": {
