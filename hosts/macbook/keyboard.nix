@@ -20,6 +20,12 @@
         #   https://apple.stackexchange.com/questions/340607/what-is-the-hex-id-for-fn-key%EF%BC%89
         tilde = "0xFF00000035";
         non-us-extra-key = "0xFF00000064";
+
+        # todo:
+        # esc       -> tab
+        # tab       -> shift
+        # shift     -> caps lock
+        # caps lock -> <eliminated>
       in
       [
         (mkKeyMapping non-us-extra-key tilde)
