@@ -292,6 +292,7 @@
                   sergv.programs.firefox.enable              = true;
                   sergv.programs.no-internet.enable          = true;
 
+                  sergv.desktop.kensington-trackball.enable  = true;
                   sergv.desktop.keybindings.enable           = true;
 
                   sergv.i2p.enable                           = true;

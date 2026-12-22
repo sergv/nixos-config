@@ -582,6 +582,10 @@
     };
   };
 
+  services.libinput = {
+    enable = true;
+  };
+
   # Enable the X11 windowing system.
   services.xserver = {
     autorun = true; # Start automatically at boot time.
